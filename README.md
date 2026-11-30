@@ -1,4 +1,4 @@
-# Juno PM
+# Juno PM by Alistair Ellis
 
 > _(one-line pitch: what Juno does, for whom, in one sentence)_
 
