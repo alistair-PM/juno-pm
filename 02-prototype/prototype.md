@@ -4,13 +4,15 @@
 
 ## Prototype link
 
-_The public share URL from your build tool. No share URL? A screenshot of the working flow is fine, the prompt is what is assessed._
+Prototype: https://insight-priority-compass.lovable.app
 
 _____
 
 ## What it demonstrates
 
-_The one flow this prototype proves._
+- Summarize the slack tickets into issues, grouping similar tickets together. top of page shows # tickets, count of tickets by severity, and count of tickets needing review.
+- Issues are sorted in prioritized order and each issue contains links to the related ticket. The links are broken since no actual Slack channel exists.
+- Tickets that are ambiguous or not clear problem defined are classified as needing review and listed below the list of issues.
 
 _____
 
