@@ -1,4 +1,4 @@
-# Prototype · Juno
+# Prototype · Juno by Alistair
 
 > Module 2 · Prototype the Idea Worth Building. The working build that tests your idea, made with your build tool of choice.
 
@@ -18,6 +18,6 @@ _____
 
 ## Debrief
 
-- **What worked:** _____
+- **What worked:** Was able to view the insights
 - **What broke / felt like a toy:** _____
-- **What I'd change next pass:** _____
+- **What I'd change next pass:** would like to have actionable recommendations and next steps
