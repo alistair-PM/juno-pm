@@ -1,8 +1,8 @@
 # Juno PM by Alistair Ellis
 
-> _(one-line pitch: what Juno does, for whom, in one sentence)_
+> Juno acts like an associate PM who reads issues from customers and internal stakeholder and creates a summary report that includes a prioritized list of engineering tickets for the PM to review and approve.
 
-_Your name · cohort · date_
+Alistair Ellis - ai-product-management-dec01-26-weekdays - December 23rd, 2026
 
 This repo is my final project for the **AI Product Management Certification**. Each module's artifact lives in its own folder.
 
